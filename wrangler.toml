@@ -1,0 +1,14 @@
+name = "strava-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-03-27"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "STRAVA_TOKENS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+preview_id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+WORKER_URL = "https://strava-mcp.REPLACE_WITH_YOUR_SUBDOMAIN.workers.dev"
+STRAVA_CLIENT_ID = ""
+STRAVA_CLIENT_SECRET = ""
